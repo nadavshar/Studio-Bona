@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:45:37.215Z",
+  "generatedAt": "2026-11-29T16:00:43.102Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -38,8 +38,8 @@
       "end_time": "11:00",
       "title": "שיעורי בר",
       "coach": "טלי",
-      "free": 1,
-      "registered": 11,
+      "free": 0,
+      "registered": 12,
       "max_users": 12
     },
     {
@@ -188,8 +188,8 @@
       "end_time": "12:30",
       "title": "מאסטר קלאס איתן גורנו",
       "coach": "איתן גורנו",
-      "free": 6,
-      "registered": 2,
+      "free": 5,
+      "registered": 3,
       "max_users": 8
     },
     {
