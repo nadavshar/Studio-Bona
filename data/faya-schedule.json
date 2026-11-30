@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:30:39.327Z",
+  "generatedAt": "2026-11-30T07:45:36.210Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -238,6 +238,16 @@
       "end_time": "12:30",
       "title": "גמישות - שפגטים",
       "coach": "שי טולדנו",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:00",
+      "end_time": "19:15",
+      "title": "היפהופ  בינוני מתקדמים אור טיט",
+      "coach": "אור טיט",
       "free": 8,
       "registered": 0,
       "max_users": 8
