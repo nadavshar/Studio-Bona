@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:15:31.525Z",
+  "generatedAt": "2026-12-02T12:30:41.725Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -24,22 +24,12 @@
     },
     {
       "date": "2026-12-03",
-      "time": "10:00",
-      "end_time": "11:15",
-      "title": "גמישות- הקשתות",
-      "coach": "שי טולדנו",
-      "free": 6,
-      "registered": 2,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-03",
-      "time": "11:15",
+      "time": "11:00",
       "end_time": "12:30",
       "title": "גמישות - שפגטים",
       "coach": "שי טולדנו",
-      "free": 6,
-      "registered": 2,
+      "free": 5,
+      "registered": 3,
       "max_users": 8
     },
     {
@@ -78,9 +68,9 @@
       "end_time": "21:30",
       "title": "דאנסהול",
       "coach": "נועם דוד",
-      "free": 0,
+      "free": 2,
       "registered": 8,
-      "max_users": 8
+      "max_users": 10
     },
     {
       "date": "2026-12-06",
