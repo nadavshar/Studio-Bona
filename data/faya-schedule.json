@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:30:38.747Z",
+  "generatedAt": "2026-12-03T14:45:34.558Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -8,8 +8,8 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
-      "free": 1,
-      "registered": 12,
+      "free": 0,
+      "registered": 13,
       "max_users": 13
     },
     {
@@ -138,8 +138,8 @@
       "end_time": "19:00",
       "title": "היפ הופ מתקדמים עם אופיר זר",
       "coach": "אופיר זר",
-      "free": 1,
-      "registered": 11,
+      "free": 0,
+      "registered": 12,
       "max_users": 12
     },
     {
