@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:45:31.678Z",
+  "generatedAt": "2026-12-03T12:00:52.209Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -70,16 +70,6 @@
       "coach": "שאקי",
       "free": 3,
       "registered": 7,
-      "max_users": 10
-    },
-    {
-      "date": "2026-12-07",
-      "time": "18:30",
-      "end_time": "20:00",
-      "title": "האוס",
-      "coach": "יובל ביטון",
-      "free": 7,
-      "registered": 3,
       "max_users": 10
     },
     {
@@ -158,8 +148,8 @@
       "end_time": "19:00",
       "title": "גמישות",
       "coach": "אביטל בונד",
-      "free": 8,
-      "registered": 0,
+      "free": 7,
+      "registered": 1,
       "max_users": 8
     },
     {
@@ -198,8 +188,8 @@
       "end_time": "19:15",
       "title": "היפהופ  בינוני מתקדמים אור טיט",
       "coach": "אור טיט",
-      "free": 8,
-      "registered": 0,
+      "free": 7,
+      "registered": 1,
       "max_users": 8
     },
     {
