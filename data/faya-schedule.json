@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:15:40.238Z",
+  "generatedAt": "2026-12-04T18:30:46.503Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -64,16 +64,6 @@
     },
     {
       "date": "2026-12-08",
-      "time": "11:00",
-      "end_time": "12:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
-      "free": 7,
-      "registered": 1,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-08",
       "time": "20:00",
       "end_time": "21:15",
       "title": "שיעור עקבים",
@@ -88,8 +78,8 @@
       "end_time": "12:30",
       "title": "מאסטר קלאס איתן גורנו",
       "coach": "איתן גורנו",
-      "free": -1,
-      "registered": 13,
+      "free": -2,
+      "registered": 14,
       "max_users": 12
     },
     {
@@ -108,8 +98,8 @@
       "end_time": "19:00",
       "title": "היפ הופ מתקדמים עם אופיר זר",
       "coach": "אופיר זר",
-      "free": -1,
-      "registered": 13,
+      "free": -2,
+      "registered": 14,
       "max_users": 12
     },
     {
@@ -130,6 +120,16 @@
       "coach": "נומה היינמן",
       "free": -4,
       "registered": 12,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "end_time": "21:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 7,
+      "registered": 1,
       "max_users": 8
     },
     {
