@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-04T13:00:51.910Z",
+  "generatedAt": "2026-12-04T13:15:36.337Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-05",
-      "time": "18:45",
-      "end_time": "20:00",
-      "title": "היפ הופ מתקדמים",
-      "coach": "אלעד ירון",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
     {
       "date": "2026-12-05",
       "time": "20:00",
@@ -108,8 +98,8 @@
       "end_time": "14:00",
       "title": "מאסטר קלאס מאיה שריקי",
       "coach": "מאיה שריקי",
-      "free": 0,
-      "registered": 10,
+      "free": -2,
+      "registered": 12,
       "max_users": 10
     },
     {
