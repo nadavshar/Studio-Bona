@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-05T17:45:30.693Z",
+  "generatedAt": "2026-12-05T18:00:42.025Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-05",
-      "time": "20:00",
-      "end_time": "21:30",
-      "title": "דאנסהול",
-      "coach": "נועם דוד",
-      "free": -1,
-      "registered": 11,
-      "max_users": 10
-    },
     {
       "date": "2026-12-06",
       "time": "11:00",
@@ -108,8 +98,8 @@
       "end_time": "20:30",
       "title": "מאסטר קלאס נומה",
       "coach": "נומה היינמן",
-      "free": -4,
-      "registered": 12,
+      "free": -5,
+      "registered": 13,
       "max_users": 8
     },
     {
