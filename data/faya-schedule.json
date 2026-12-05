@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:30:40.356Z",
+  "generatedAt": "2026-12-05T16:45:32.718Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -8,9 +8,9 @@
       "end_time": "21:30",
       "title": "דאנסהול",
       "coach": "נועם דוד",
-      "free": 3,
+      "free": 0,
       "registered": 10,
-      "max_users": 13
+      "max_users": 10
     },
     {
       "date": "2026-12-06",
@@ -128,8 +128,8 @@
       "end_time": "12:30",
       "title": "גמישות",
       "coach": "שי טולדנו",
-      "free": 7,
-      "registered": 1,
+      "free": 6,
+      "registered": 2,
       "max_users": 8
     },
     {
