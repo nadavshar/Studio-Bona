@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:45:34.398Z",
+  "generatedAt": "2026-12-07T22:00:44.488Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -418,6 +418,16 @@
       "end_time": "20:15",
       "title": "מאסטר קלאס דאנסהול killerbean",
       "coach": "Killerbean",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:00",
+      "end_time": "12:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "שליו פרידמן",
       "free": 8,
       "registered": 0,
       "max_users": 8
