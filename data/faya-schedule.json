@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:45:35.951Z",
+  "generatedAt": "2026-12-08T22:00:47.080Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -418,6 +418,36 @@
       "end_time": "12:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "שליו פרידמן",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "end_time": "11:00",
+      "title": "שיעורי בר",
+      "coach": "גילי גרינשטיין",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:00",
+      "end_time": "12:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "end_time": "22:00",
+      "title": "שיעור עקבים",
+      "coach": "גניה גפונוב",
       "free": 8,
       "registered": 0,
       "max_users": 8
