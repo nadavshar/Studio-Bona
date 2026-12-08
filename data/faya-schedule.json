@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:45:35.149Z",
+  "generatedAt": "2026-12-08T18:00:48.762Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -8,8 +8,8 @@
       "end_time": "12:30",
       "title": "מאסטר קלאס איתן גורנו",
       "coach": "איתן גורנו",
-      "free": -7,
-      "registered": 19,
+      "free": -8,
+      "registered": 20,
       "max_users": 12
     },
     {
@@ -78,9 +78,9 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
-      "free": 0,
+      "free": 2,
       "registered": 8,
-      "max_users": 8
+      "max_users": 10
     },
     {
       "date": "2026-12-10",
@@ -238,8 +238,8 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
-      "free": 4,
-      "registered": 4,
+      "free": 3,
+      "registered": 5,
       "max_users": 8
     },
     {
