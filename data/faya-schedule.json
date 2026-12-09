@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-09T17:00:48.355Z",
+  "generatedAt": "2026-12-09T17:15:35.818Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "end_time": "21:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
-      "free": -1,
-      "registered": 9,
-      "max_users": 8
-    },
     {
       "date": "2026-12-10",
       "time": "11:00",
@@ -124,16 +114,6 @@
     },
     {
       "date": "2026-12-15",
-      "time": "11:00",
-      "end_time": "12:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-15",
       "time": "19:00",
       "end_time": "20:30",
       "title": "מאסטר קלאס נומה",
@@ -161,6 +141,16 @@
       "free": 8,
       "registered": 0,
       "max_users": 8
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:00",
+      "end_time": "21:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 1,
+      "registered": 9,
+      "max_users": 10
     },
     {
       "date": "2026-12-17",
