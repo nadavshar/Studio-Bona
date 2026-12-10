@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-10T16:45:33.512Z",
+  "generatedAt": "2026-12-10T17:00:53.030Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-10",
-      "time": "19:00",
-      "end_time": "20:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "אדל אוייף",
-      "free": -1,
-      "registered": 11,
-      "max_users": 10
-    },
     {
       "date": "2026-12-10",
       "time": "19:30",
@@ -38,8 +28,8 @@
       "end_time": "12:00",
       "title": "אימון מדרגה",
       "coach": "גמליאל",
-      "free": 4,
-      "registered": 4,
+      "free": 3,
+      "registered": 5,
       "max_users": 8
     },
     {
