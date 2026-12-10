@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:45:33.853Z",
+  "generatedAt": "2026-12-10T11:00:47.109Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -18,8 +18,8 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
-      "free": 0,
-      "registered": 10,
+      "free": -1,
+      "registered": 11,
       "max_users": 10
     },
     {
@@ -28,9 +28,9 @@
       "end_time": "21:00",
       "title": "THE SWITCH- שיעורים מתחלפים",
       "coach": "נועה אברמוב",
-      "free": 0,
+      "free": 2,
       "registered": 8,
-      "max_users": 8
+      "max_users": 10
     },
     {
       "date": "2026-12-11",
