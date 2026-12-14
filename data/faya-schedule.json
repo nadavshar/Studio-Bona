@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:15:35.639Z",
+  "generatedAt": "2026-12-14T16:30:39.822Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -78,8 +78,8 @@
       "end_time": "20:00",
       "title": "מאסטר קלאס דליה בן סירא",
       "coach": "דליה בן סירא",
-      "free": 3,
-      "registered": 5,
+      "free": 2,
+      "registered": 6,
       "max_users": 8
     },
     {
@@ -88,9 +88,9 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
-      "free": 0,
+      "free": 2,
       "registered": 8,
-      "max_users": 8
+      "max_users": 10
     },
     {
       "date": "2026-12-18",
