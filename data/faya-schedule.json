@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:00:46.200Z",
+  "generatedAt": "2026-12-14T09:15:31.280Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -358,6 +358,16 @@
       "end_time": "12:30",
       "title": "גמישות",
       "coach": "שי טולדנו",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:00",
+      "end_time": "18:00",
+      "title": "אימון sculpt",
+      "coach": "שירה בוסני",
       "free": 8,
       "registered": 0,
       "max_users": 8
