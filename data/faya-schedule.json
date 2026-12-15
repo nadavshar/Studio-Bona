@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:30:37.930Z",
+  "generatedAt": "2026-12-15T07:45:37.630Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -58,8 +58,8 @@
       "end_time": "11:00",
       "title": "שיעורי בר",
       "coach": "עדי מיוחס",
-      "free": 6,
-      "registered": 2,
+      "free": 7,
+      "registered": 1,
       "max_users": 8
     },
     {
@@ -328,8 +328,8 @@
       "end_time": "20:00",
       "title": "אפרו מתחילות עם שחר",
       "coach": "שחר חגיוב",
-      "free": 6,
-      "registered": 2,
+      "free": 5,
+      "registered": 3,
       "max_users": 8
     },
     {
