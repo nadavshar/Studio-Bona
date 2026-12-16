@@ -1,25 +1,15 @@
 {
-  "generatedAt": "2026-12-16T15:45:37.577Z",
+  "generatedAt": "2026-12-16T16:00:51.063Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-16",
-      "time": "18:00",
-      "end_time": "19:00",
-      "title": "גמישות",
-      "coach": "אביטל בונד",
-      "free": 3,
-      "registered": 5,
-      "max_users": 8
-    },
     {
       "date": "2026-12-16",
       "time": "20:00",
       "end_time": "21:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "ליאור אייסיג",
-      "free": 0,
-      "registered": 21,
+      "free": -1,
+      "registered": 22,
       "max_users": 21
     },
     {
