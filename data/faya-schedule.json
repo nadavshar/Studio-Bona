@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:30:42.876Z",
+  "generatedAt": "2026-12-16T09:45:40.377Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -130,16 +130,6 @@
       "coach": "שחר חגיוב",
       "free": 3,
       "registered": 5,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:00",
-      "end_time": "21:30",
-      "title": "שיעור עקבים",
-      "coach": "שירה",
-      "free": 6,
-      "registered": 2,
       "max_users": 8
     },
     {
@@ -297,9 +287,9 @@
       "time": "20:30",
       "end_time": "22:00",
       "title": "שיעור עקבים",
-      "coach": "גניה גפונוב",
-      "free": 7,
-      "registered": 1,
+      "coach": "שירה",
+      "free": 6,
+      "registered": 2,
       "max_users": 8
     },
     {
