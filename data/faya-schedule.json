@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:00:51.832Z",
+  "generatedAt": "2026-12-17T08:15:32.229Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -123,6 +123,16 @@
       "max_users": 8
     },
     {
+      "date": "2026-12-23",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
       "date": "2026-12-24",
       "time": "10:00",
       "end_time": "11:00",
@@ -150,6 +160,16 @@
       "coach": "אור טיט",
       "free": 7,
       "registered": 1,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 8,
+      "registered": 0,
       "max_users": 8
     },
     {
@@ -273,6 +293,16 @@
       "max_users": 8
     },
     {
+      "date": "2026-12-30",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
       "date": "2026-12-31",
       "time": "10:00",
       "end_time": "11:00",
@@ -308,6 +338,16 @@
       "end_time": "20:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "אדל אוייף",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
       "free": 8,
       "registered": 0,
       "max_users": 8
@@ -368,6 +408,16 @@
       "end_time": "20:00",
       "title": "אפרו מתחילות עם שחר",
       "coach": "שחר חגיוב",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
       "free": 8,
       "registered": 0,
       "max_users": 8
