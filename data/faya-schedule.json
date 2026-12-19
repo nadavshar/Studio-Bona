@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-19T17:45:37.487Z",
+  "generatedAt": "2026-12-19T18:00:46.470Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "end_time": "21:30",
-      "title": "קולאב שחר ודני",
-      "coach": "דניאל חזן",
-      "free": 0,
-      "registered": 15,
-      "max_users": 15
-    },
     {
       "date": "2026-12-19",
       "time": "20:30",
@@ -85,21 +75,21 @@
     {
       "date": "2026-12-23",
       "time": "19:00",
-      "end_time": "20:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
-      "free": 7,
-      "registered": 1,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-23",
-      "time": "19:00",
       "end_time": "20:30",
       "title": "מאסטר קלאס עקבים",
       "coach": "דניאל לני",
       "free": 2,
       "registered": 6,
+      "max_users": 8
+    },
+    {
+      "date": "2026-12-23",
+      "time": "19:00",
+      "end_time": "20:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "ליאור אייסיג",
+      "free": 7,
+      "registered": 1,
       "max_users": 8
     },
     {
@@ -128,16 +118,6 @@
       "end_time": "19:15",
       "title": "היפהופ  בינוני מתקדמים אור טיט",
       "coach": "אור טיט",
-      "free": 6,
-      "registered": 2,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-24",
-      "time": "19:00",
-      "end_time": "20:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
       "free": 6,
       "registered": 2,
       "max_users": 8
@@ -323,16 +303,6 @@
       "max_users": 8
     },
     {
-      "date": "2026-12-31",
-      "time": "19:00",
-      "end_time": "20:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
-    {
       "date": "2027-01-01",
       "time": "10:00",
       "end_time": "11:00",
@@ -438,16 +408,6 @@
       "end_time": "20:30",
       "title": "THE SWITCH- שיעורים מתחלפים",
       "coach": "שיר קשטרי",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
-    {
-      "date": "2027-01-07",
-      "time": "19:00",
-      "end_time": "20:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "ליאור אייסיג",
       "free": 8,
       "registered": 0,
       "max_users": 8
