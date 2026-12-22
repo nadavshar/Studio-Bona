@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:45:39.258Z",
+  "generatedAt": "2026-12-22T11:00:54.411Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -78,8 +78,8 @@
       "end_time": "11:00",
       "title": "שיעורי בר",
       "coach": "עמית זייתון",
-      "free": -1,
-      "registered": 9,
+      "free": 0,
+      "registered": 8,
       "max_users": 8
     },
     {
@@ -98,8 +98,8 @@
       "end_time": "13:00",
       "title": "היפהופ נשים מתחילות",
       "coach": "ליאור אייסיג",
-      "free": 1,
-      "registered": 7,
+      "free": 2,
+      "registered": 6,
       "max_users": 8
     },
     {
