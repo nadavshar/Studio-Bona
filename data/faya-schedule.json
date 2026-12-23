@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:00:54.247Z",
+  "generatedAt": "2026-12-23T08:15:56.049Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -284,16 +284,6 @@
     },
     {
       "date": "2027-01-05",
-      "time": "18:30",
-      "end_time": "20:00",
-      "title": "אפרו מתחילות עם שחר",
-      "coach": "שחר חגיוב",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
-    {
-      "date": "2027-01-05",
       "time": "20:00",
       "end_time": "21:30",
       "title": "דאנסהול",
@@ -418,16 +408,6 @@
       "end_time": "12:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "ליאור אייסיג",
-      "free": 8,
-      "registered": 0,
-      "max_users": 8
-    },
-    {
-      "date": "2027-01-12",
-      "time": "18:30",
-      "end_time": "20:00",
-      "title": "אפרו מתחילות עם שחר",
-      "coach": "שחר חגיוב",
       "free": 8,
       "registered": 0,
       "max_users": 8
