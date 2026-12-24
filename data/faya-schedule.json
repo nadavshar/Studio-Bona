@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-24T11:30:44.995Z",
+  "generatedAt": "2026-12-24T11:45:47.124Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-24",
-      "time": "18:00",
-      "end_time": "19:15",
-      "title": "היפהופ  בינוני מתקדמים אור טיט",
-      "coach": "אור טיט",
-      "free": 4,
-      "registered": 4,
-      "max_users": 8
-    },
     {
       "date": "2026-12-24",
       "time": "19:15",
@@ -230,6 +220,16 @@
       "coach": "אור שגב",
       "free": 6,
       "registered": 2,
+      "max_users": 8
+    },
+    {
+      "date": "2027-01-03",
+      "time": "21:00",
+      "end_time": "22:15",
+      "title": "היפהופ  בינוני מתקדמים אור טיט",
+      "coach": "אור טיט",
+      "free": 5,
+      "registered": 3,
       "max_users": 8
     },
     {
