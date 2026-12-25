@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-25T07:45:36.352Z",
+  "generatedAt": "2026-12-25T08:00:51.603Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-25",
-      "time": "10:00",
-      "end_time": "11:00",
-      "title": "שיעורי בר",
-      "coach": "עמית זייתון",
-      "free": -1,
-      "registered": 9,
-      "max_users": 8
-    },
     {
       "date": "2026-12-25",
       "time": "11:45",
@@ -28,8 +18,8 @@
       "end_time": "14:30",
       "title": "שיעור פיוזן",
       "coach": "רוני בנגמין",
-      "free": 5,
-      "registered": 3,
+      "free": 4,
+      "registered": 4,
       "max_users": 8
     },
     {
