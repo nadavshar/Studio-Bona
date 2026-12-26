@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:00:52.336Z",
+  "generatedAt": "2026-12-26T12:15:36.862Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -14,22 +14,12 @@
     },
     {
       "date": "2026-12-26",
-      "time": "19:00",
-      "end_time": "20:30",
-      "title": "מאסטר קלאס אור נוימן",
-      "coach": "אור נוימן",
-      "free": 0,
-      "registered": 8,
-      "max_users": 8
-    },
-    {
-      "date": "2026-12-26",
       "time": "20:30",
       "end_time": "22:00",
       "title": "מאסטר קלאס מאיה שריקי",
       "coach": "מאיה שריקי",
-      "free": 0,
-      "registered": 11,
+      "free": -1,
+      "registered": 12,
       "max_users": 11
     },
     {
@@ -290,6 +280,16 @@
       "coach": "נומה היינמן",
       "free": 8,
       "registered": 0,
+      "max_users": 8
+    },
+    {
+      "date": "2027-01-09",
+      "time": "19:00",
+      "end_time": "20:30",
+      "title": "מאסטר קלאס אור נוימן",
+      "coach": "אור נוימן",
+      "free": 0,
+      "registered": 8,
       "max_users": 8
     },
     {
