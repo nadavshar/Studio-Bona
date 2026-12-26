@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:15:39.218Z",
+  "generatedAt": "2026-12-26T09:30:44.364Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -28,9 +28,9 @@
       "end_time": "22:00",
       "title": "מאסטר קלאס מאיה שריקי",
       "coach": "מאיה שריקי",
-      "free": 4,
+      "free": 0,
       "registered": 11,
-      "max_users": 15
+      "max_users": 11
     },
     {
       "date": "2026-12-28",
@@ -38,8 +38,8 @@
       "end_time": "12:15",
       "title": "היפהופ נשים מתחילות",
       "coach": "פדה",
-      "free": 2,
-      "registered": 6,
+      "free": 1,
+      "registered": 7,
       "max_users": 8
     },
     {
