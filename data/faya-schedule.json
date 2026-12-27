@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:15:35.581Z",
+  "generatedAt": "2026-12-27T22:31:02.463Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -38,8 +38,8 @@
       "end_time": "22:00",
       "title": "שיעור עקבים",
       "coach": "שירה",
-      "free": 1,
-      "registered": 9,
+      "free": 2,
+      "registered": 8,
       "max_users": 10
     },
     {
@@ -258,8 +258,8 @@
       "end_time": "20:30",
       "title": "מאסטר קלאס אור נוימן",
       "coach": "אור נוימן",
-      "free": 7,
-      "registered": 8,
+      "free": 6,
+      "registered": 9,
       "max_users": 15
     },
     {
