@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:30:41.235Z",
+  "generatedAt": "2026-12-27T08:45:34.249Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -278,8 +278,8 @@
       "end_time": "22:00",
       "title": "מאסטר קלאס מאיה שריקי",
       "coach": "מאיה שריקי",
-      "free": 0,
-      "registered": 15,
+      "free": 1,
+      "registered": 14,
       "max_users": 15
     },
     {
