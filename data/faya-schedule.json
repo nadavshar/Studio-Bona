@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:45:41.556Z",
+  "generatedAt": "2026-12-28T22:00:52.807Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
     {
@@ -411,6 +411,16 @@
       "free": 10,
       "registered": 0,
       "max_users": 10
+    },
+    {
+      "date": "2027-01-18",
+      "time": "11:00",
+      "end_time": "12:15",
+      "title": "היפהופ נשים מתחילות",
+      "coach": "פדה",
+      "free": 8,
+      "registered": 0,
+      "max_users": 8
     }
   ]
 }
