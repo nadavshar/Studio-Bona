@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-31T07:45:39.840Z",
+  "generatedAt": "2026-12-31T08:00:48.399Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2026-12-31",
-      "time": "10:00",
-      "end_time": "11:15",
-      "title": "היפהופ נשים מתחילות",
-      "coach": "אדל אוייף",
-      "free": 1,
-      "registered": 7,
-      "max_users": 8
-    },
     {
       "date": "2026-12-31",
       "time": "11:00",
@@ -28,8 +18,8 @@
       "end_time": "13:30",
       "title": "אפרו מתחילות עם שחר",
       "coach": "שחר חגיוב",
-      "free": 2,
-      "registered": 10,
+      "free": 1,
+      "registered": 11,
       "max_users": 12
     },
     {
