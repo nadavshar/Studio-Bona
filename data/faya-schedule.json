@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2027-01-02T08:45:32.683Z",
+  "generatedAt": "2027-01-02T09:00:47.399Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2027-01-02",
-      "time": "12:00",
-      "end_time": "13:30",
-      "title": "שיעור עקבים",
-      "coach": "גניה גפונוב",
-      "free": 3,
-      "registered": 9,
-      "max_users": 12
-    },
     {
       "date": "2027-01-02",
       "time": "19:30",
@@ -141,6 +131,16 @@
       "free": 6,
       "registered": 2,
       "max_users": 8
+    },
+    {
+      "date": "2027-01-09",
+      "time": "12:00",
+      "end_time": "13:30",
+      "title": "שיעור עקבים",
+      "coach": "גניה גפונוב",
+      "free": 3,
+      "registered": 9,
+      "max_users": 12
     },
     {
       "date": "2027-01-09",
