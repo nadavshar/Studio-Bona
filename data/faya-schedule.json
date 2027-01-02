@@ -1,27 +1,7 @@
 {
-  "generatedAt": "2027-01-02T12:00:52.720Z",
+  "generatedAt": "2027-01-02T12:15:50.621Z",
   "signupUrl": "https://rmzsovuz.web.arboxapp.com/group?whitelabel=Arbox&lang=he&location=21821&referrer=SITE&utm_source=ig&utm_medium=social&utm_content=link_in_bio&allLocations=false",
   "classes": [
-    {
-      "date": "2027-01-02",
-      "time": "20:00",
-      "end_time": "21:30",
-      "title": "דאנסהול | אפרו עם ליאור",
-      "coach": "ליאור קריאף",
-      "free": 6,
-      "registered": 4,
-      "max_users": 10
-    },
-    {
-      "date": "2027-01-03",
-      "time": "21:00",
-      "end_time": "22:15",
-      "title": "היפהופ  בינוני מתקדמים אור טיט",
-      "coach": "אור טיט",
-      "free": 5,
-      "registered": 3,
-      "max_users": 8
-    },
     {
       "date": "2027-01-04",
       "time": "11:00",
@@ -123,6 +103,16 @@
       "max_users": 8
     },
     {
+      "date": "2027-01-08",
+      "time": "11:30",
+      "end_time": "13:00",
+      "title": "דאנסהול | אפרו עם ליאור",
+      "coach": "ליאור קריאף",
+      "free": 6,
+      "registered": 4,
+      "max_users": 10
+    },
+    {
       "date": "2027-01-09",
       "time": "12:00",
       "end_time": "13:30",
@@ -171,6 +161,16 @@
       "free": 10,
       "registered": 10,
       "max_users": 20
+    },
+    {
+      "date": "2027-01-10",
+      "time": "21:00",
+      "end_time": "22:15",
+      "title": "היפהופ  בינוני מתקדמים אור טיט",
+      "coach": "אור טיט",
+      "free": 5,
+      "registered": 3,
+      "max_users": 8
     },
     {
       "date": "2027-01-11",
